@@ -16,7 +16,7 @@ Feature: PDFKit is a library that allows the generation of PDF documents from No
 ## 5. Dotenv
 Feature: Dotenv is a dependency that helps load environment variables from a .env file to process.env, making it easier to manage environment-dependent and private configurations without including them in the source code. This is especially useful for handling API keys, database secrets, and other sensitive settings securely and efficiently.
 
-## 6. Corks
+## 6. Cors
 Feature: Cors (Cross-Origin Resource Sharing) is a middleware package for Express that allows you to configure cross-origin resource sharing policies. In UPResuMe, it is used to allow the frontend, possibly hosted on a different domain, to seamlessly interact with the backend, handling HTTP requests that cross domain boundaries in a secure and controlled manner.
 
 These minor technologies are fundamental to the performance, security and functionality of the UPResuMe project, complementing the capabilities of the major technologies and ensuring that the platform is robust and reliable.
