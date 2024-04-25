@@ -42,3 +42,14 @@ Guidance on how to select and use development tools that promote the security of
 3. [JS Style File Including Both CSS and SX](JS-Style-File-Including-Both-CSS-and-SX)
 4. [Code Documentation with JSDoc](Code-Documentation-with-JSDoc)
 5. [Prettier and ESlint](Prettier-and-ESlint)
+
+
+# Guide for the Evaluation and Selection of Development Tools
+
+Even if core technologies like PostgreSQL, React, and Node.js are already established for the project, creating a simplified guide that details the process for selecting secondary tools is still essential. This guide will help ensure the team makes informed choices that support development efficiency and quality. It will also serve as a vital resource to quickly familiarize new team members with the adopted technologies and practices. Furthermore, it is important to monitor that existing technologies are functional at all times and that they are always compatible with each other.
+
+# Index
+1. [Main Technologies](Main-Technologies)
+2. [Integration of Resend for Sending Emails in the UPResuMe Project](Integration-of-Resend-for-Sending-Emails-in-the-UPResuMe-Project)
+3. [Tecnologías Menores en el Proyecto UPResuMe](Tecnologías-Menores-en-el-Proyecto-UPResuMe)
+
