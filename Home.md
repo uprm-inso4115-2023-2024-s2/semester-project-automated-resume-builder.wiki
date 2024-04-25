@@ -51,5 +51,5 @@ Even if core technologies like PostgreSQL, React, and Node.js are already establ
 # Index
 1. [Main Technologies](Main-Technologies)
 2. [Integration of Resend for Sending Emails in the UPResuMe Project](Integration-of-Resend-for-Sending-Emails-in-the-UPResuMe-Project)
-3. [Tecnologías Menores en el Proyecto UPResuMe](Tecnologías-Menores-en-el-Proyecto-UPResuMe)
+3. [Minor Technologies in the UPResuMe Project](Minor-Technologies-in-the-UPResuMe-Project)
 
